@@ -4,36 +4,36 @@ LeetCode: https://leetcode.com/problems/binary-tree-inorder-traversal/
 
 ## 1. Problem
 
-TODO: Describe the problem in my own words.
+Return the values in a binary tree in left subtree, node, right subtree order.
 
 ## 2. Approach
 
-TODO: Explain my algorithm step by step.
+1. Start with an empty list.
+2. At a missing node, return to the caller.
+3. Visit the left subtree, add the current value, then visit the right subtree.
 
 ### Example trace
 
-TODO: Walk through an example and describe each recursive call or iteration.
+1. Start at `1` in `[1,null,2,3]`. Its left subtree is empty, so add `1`.
+2. Visit `2`. Before adding it, visit its left child `3` and add `3`.
+3. Return to `2` and add it. The result is `[1,3,2]`.
 
 ### Challenges and testing
 
-TODO: Describe what I tried, which cases I tested, and what did not work (if applicable).
+Inorder traversal delays recording a node until its left subtree is done. Local checks cover the trace, an empty tree, a single node, and a full tree.
 
 ## 3. Time Complexity
 
-**Time Complexity:** TODO
-
-TODO: Explain why.
+**Time complexity** — O(n). The traversal visits each of the `n` nodes once.
 
 ## 4. Space Complexity
 
-**Space Complexity:** TODO
-
-TODO: Explain why, including recursion stack if used.
+**Space complexity** — O(h) auxiliary space for at most one active call per level, where `h` is the tree height. The returned list uses O(n) space.
 
 ## 5. Reflection / Improvement
 
-TODO: Could the solution be improved? What would change, and what complexity could it achieve?
+The position of `values.add` determines the traversal order. An explicit stack can replace recursion while keeping O(n) time and O(h) auxiliary space.
 
 ## Source Code
 
-TODO: Add my Java solution file to this folder once completed.
+[Solution.java](./Solution.java) uses the `TreeNode` class supplied by LeetCode.

@@ -21,4 +21,4 @@ For each task, add a working Java solution and complete its own README report:
 
 **Goal:** Understand and analyze your own algorithm. Beginner-friendly, explainable solutions are preferred over copied optimal solutions.
 
-**Status:** Task folders and report templates prepared. Solutions and reports are not yet completed.
+**Status:** All 3 Java solutions and reports are complete. All 3 tasks passed local Java checks.
